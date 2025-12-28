@@ -1,4 +1,5 @@
 #Localizer
+
 Ce projet présente une méthode pour localiser une source de signal en deux dimensions à partir de trois balises fixes dont les coordonnées sont connues.
 À partir des distances mesurées entre la source et chaque balise, le problème est modélisé mathématiquement, interprété géométriquement comme une intersection de cercles, puis résolu numériquement à l’aide de la méthode des moindres carrés.
 
